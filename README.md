@@ -22,6 +22,18 @@ TM1637 的 CLK 接开发板 D10，DIO 接 D9。DS1307 使用 I²C，其 SDA、SC
 
 启动时数码管会短暂显示 `ABCD`；随后显示分秒，每秒切换冒号。若 RTC 未运行，程序尝试使用编译时间设置 RTC。
 
+## 更新到 GitHub
+
+在 RTCtester 文件夹中打开 Git Bash。修改并保存文件后，依次执行：
+
+```bash
+git add .
+git commit -m "说明本次修改"
+git push
+```
+
+可以用 `git status` 检查文件状态，用 `git log --oneline` 查看本地提交历史。首次推送已关联远程 main 分支，后续直接执行 `git push` 即可。
+
 ## 当前状态
 
 本仓库用于保存和托管实验提供的原始示例，尚未进行编译、接板或硬件验证。原示例中的 `hour` 变量没有从 RTC 读取赋值，因此串口打印的小时值保持为 0；数码管显示的是分秒。
