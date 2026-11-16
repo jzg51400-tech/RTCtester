@@ -1,0 +1,22 @@
+# Arduino build outputs
+build/
+out/
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+*.a
+*.eep
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
